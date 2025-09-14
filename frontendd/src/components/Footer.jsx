@@ -5,7 +5,6 @@ import { Link } from "react-router-dom";
 const navLinks = [
   { name: "Home", href: "/" },
   { name: "Shop", href: "#" },
-  { name: "Collections", href: "#" },
   { name: "About", href: "#" },
   { name: "Contact", href: "#" },
 ];
