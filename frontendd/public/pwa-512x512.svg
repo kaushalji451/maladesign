@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="192px" height="192px" viewBox="0 0 192 192" version="1.1">
+<defs>
+<linearGradient id="linear0" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1" y2="0" gradientTransform="matrix(135.764502,135.764502,-135.764502,135.764502,96,-39.764502)">
+<stop offset="0" style="stop-color:rgb(80.784314%,66.666667%,58.823529%);stop-opacity:1;"/>
+<stop offset="1" style="stop-color:rgb(56.078431%,66.27451%,51.372549%);stop-opacity:1;"/>
+</linearGradient>
+</defs>
+<g id="surface1">
+<rect x="0" y="0" width="192" height="192" style="fill:url(#linear0);stroke:none;"/>
+<path style="fill-rule:nonzero;fill:rgb(26.666668%,32.156864%,44.705883%);fill-opacity:1;stroke-width:0.05;stroke-linecap:butt;stroke-linejoin:miter;stroke:rgb(78.431374%,31.764707%,18.039216%);stroke-opacity:1;stroke-miterlimit:4;" d="M 1.070055 -14.220195 L 5.580076 -14.220195 L 8.75 -4.329797 L 11.90993 -14.220195 L 16.429946 -14.220195 L 16.429946 -0.0000936985 L 12.99017 -0.0000936985 L 12.99017 -3.319936 L 13.319989 -10.119948 L 9.879796 -0.0000936985 L 7.620205 -0.0000936985 L 4.170018 -10.129943 L 4.499836 -3.319936 L 4.499836 -0.0000936985 L 1.070055 -0.0000936985 Z M 1.070055 -14.220195 " transform="matrix(9.380153,0,0,9.380153,13.923661,162.692285)"/>
+</g>
+</svg>
