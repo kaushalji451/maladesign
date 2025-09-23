@@ -11,7 +11,7 @@ export default defineConfig({
       includeAssets: ['favicon.ico', 'robots.txt', 'apple-touch-icon.png'],
       manifest: {
         name: 'Mala Design',
-        short_name: 'ViteApp',
+        short_name: 'Mala Design',
         description: 'My awesome Vite React Progressive Web App',
         theme_color: '#ffffff',
         background_color: '#ffffff',
