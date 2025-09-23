@@ -14,7 +14,7 @@ export default function Guleband() {
     }, []);
 
     return (
-    <div className="min-h-screen bg-[#121212] flex flex-col items-center px-4 py-12 font-poppins">
+    <div className="min-h-screen bg-gradient-to-br from-[#121212] to-[#1a1a2e] flex flex-col items-center px-4 py-12 font-poppins">
       {/* Heading */}
       <h1 className="text-3xl md:text-4xl font-bold tracking-wide mb-12 text-[#d4c89a] border-b-4 border-[#bfa46f] pb-2">
         Mala Designs Collection

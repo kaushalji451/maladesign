@@ -2,6 +2,7 @@
 import React, { useState, useEffect } from "react";
 import { FiSearch, FiShoppingCart, FiMenu, FiX } from "react-icons/fi";
 import { Link } from "react-router-dom";
+
 const navLinks = [
   { name: "Home", href: "/" },
   { name: "Shop", href: "#" },
@@ -18,15 +19,12 @@ export default function Navbar() {
   useEffect(() => {
     const handleScroll = () => {
       if (window.scrollY > lastScrollY) {
-        // scrolling down → hide navbar
         setVisible(false);
       } else {
-        // scrolling up → show navbar
         setVisible(true);
       }
       setLastScrollY(window.scrollY);
     };
-
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, [lastScrollY]);
@@ -36,32 +34,32 @@ export default function Navbar() {
       <nav
         className={`fixed top-0 left-0 w-full z-50 transition-all duration-500 ${
           visible ? "translate-y-0" : "-translate-y-full"
-        } bg-[#1a1a1a]/95 backdrop-blur-sm shadow-md`}
+        } bg-gradient-to-r from-[#1a1a1a]/90 via-[#121212]/80 to-[#1a1a1a]/90 backdrop-blur-md shadow-xl border-b border-[#bfa46f]/30`}
       >
         <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
           <div className="flex items-center justify-between h-16">
             {/* Logo */}
             <Link
               to="/"
-              className="text-white font-semibold text-xl tracking-wide font-poppins select-none"
+              className="text-[#bfa46f] font-bold text-2xl tracking-wide font-poppins select-none hover:text-[#d4c89a] transition-colors duration-300 "
             >
-              Mala Design
+              <img src="/logo.png" alt="" className=" w-40 mt-2 "/>
             </Link>
 
             {/* Nav Links */}
             <ul className="hidden md:flex space-x-10 font-poppins text-white text-sm tracking-wide">
               {navLinks.map((link) => (
-                <li key={link.name}>
+                <li key={link.name} className="relative group">
                   <Link
                     to={link.href}
-                    className="relative px-1 py-1 hover:text-[#bfa46f] transition-colors duration-300"
+                    className="px-1 py-1 transition-colors duration-300 hover:text-[#bfa46f]"
                   >
                     {link.name}
-                    <span
-                      className="absolute left-0 -bottom-1 w-full h-[2px] bg-[#bfa46f] opacity-0 hover:opacity-100 transition-opacity duration-300 rounded"
-                      aria-hidden="true"
-                    />
                   </Link>
+                  <span
+                    className="absolute left-0 -bottom-1 w-full h-[2px] bg-gradient-to-r from-[#bfa46f] to-[#d4c89a] opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded"
+                    aria-hidden="true"
+                  />
                 </li>
               ))}
             </ul>
@@ -96,13 +94,13 @@ export default function Navbar() {
 
         {/* Mobile Menu */}
         {mobileMenuOpen && (
-          <div className="md:hidden bg-[#1a1a1a]/95 backdrop-blur-sm shadow-inner">
+          <div className="md:hidden bg-[#1a1a1a]/95 backdrop-blur-md shadow-inner border-t border-[#bfa46f]/30">
             <ul className="flex flex-col space-y-4 px-6 py-6 font-poppins text-white text-base tracking-wide">
               {navLinks.map((link) => (
                 <li key={link.name}>
                   <Link
                     to={link.href}
-                    className="block hover:text-[#bfa46f] transition-colors duration-300"
+                    className="block transition-colors duration-300 hover:text-[#d4c89a]"
                     onClick={() => setMobileMenuOpen(false)}
                   >
                     {link.name}

@@ -2,6 +2,7 @@
 import React from "react";
 import { FaInstagram, FaFacebookF, FaPinterestP } from "react-icons/fa";
 import { Link } from "react-router-dom";
+
 const navLinks = [
   { name: "Home", href: "/" },
   { name: "Shop", href: "#" },
@@ -17,18 +18,14 @@ const socialLinks = [
 
 export default function Footer() {
   return (
-    <footer className="bg-[#121212] text-white font-poppins select-none">
-      <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-12 flex flex-col md:flex-row justify-between items-start md:items-center gap-10 md:gap-0">
+    <footer className="bg-gradient-to-t from-[#1a1a1a]/95 via-[#121212]/90 to-[#1a1a1a]/95 text-white font-poppins select-none shadow-inner">
+      <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 flex flex-col md:flex-row justify-between items-start md:items-center gap-10 md:gap-0 ">
         
         {/* Logo + Tagline */}
         <div className="flex flex-col space-y-2 max-w-xs">
-          <Link
-            to="/"
-            className="text-[#bfa46f] font-semibold text-2xl tracking-wide"
-          >
-            Mala Design
+          <Link to="/" className="text-[#bfa46f] font-semibold text-2xl tracking-wide hover:text-[#d4c89a] transition-colors duration-300">
+            <img src="/logo2.png" alt="Gimni Logo" className="w-40" />
           </Link>
-          <p className="text-sm text-[#d4c89a]">Crafted with Intention</p>
         </div>
 
         {/* Quick Links */}
@@ -62,7 +59,7 @@ export default function Footer() {
       </div>
 
       {/* Bottom strip */}
-      <div className="bg-[#0d0d0d] text-[#7a6f3d] text-center text-xs py-3 font-poppins select-none">
+      <div className="bg-[#0d0d0d] text-[#bfa46f]/70 text-center text-xs py-3 font-poppins select-none border-t border-[#bfa46f]/20">
         © 2025 Mala Design. All Rights Reserved.
       </div>
     </footer>
