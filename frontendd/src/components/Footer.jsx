@@ -18,12 +18,12 @@ const socialLinks = [
 
 export default function Footer() {
   return (
-    <footer className="bg-gradient-to-t from-[#1a1a1a]/95 via-[#121212]/90 to-[#1a1a1a]/95 text-white font-poppins select-none shadow-inner">
-      <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 flex flex-col md:flex-row justify-between items-start md:items-center gap-10 md:gap-0 ">
+    <footer className="bg-gradient-to-t from-[#1a1a1a]/95  via-[#121212]/90 to-[#1a1a1a]/95 text-white font-poppins select-none shadow-inner">
+      <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 max-sm:pb-10 flex flex-col md:flex-row justify-between items-start md:items-center gap-10 md:gap-0 ">
         
         {/* Logo + Tagline */}
-        <div className="flex flex-col space-y-2 max-w-xs">
-          <Link to="/" className="text-[#bfa46f] font-semibold text-2xl tracking-wide hover:text-[#d4c89a] transition-colors duration-300">
+        <div className=" ">
+          <Link to="/">
             <img src="/logo2.png" alt="Gimni Logo" className="w-40" />
           </Link>
         </div>

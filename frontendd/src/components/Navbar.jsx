@@ -32,18 +32,17 @@ export default function Navbar() {
   return (
     <>
       <nav
-        className={`fixed top-0 left-0 w-full z-50 transition-all duration-500 ${
-          visible ? "translate-y-0" : "-translate-y-full"
-        } bg-gradient-to-r from-[#1a1a1a]/90 via-[#121212]/80 to-[#1a1a1a]/90 backdrop-blur-md shadow-xl border-b border-[#bfa46f]/30`}
+        className={`fixed top-0 left-0 w-full z-50 transition-all duration-500 ${visible ? "translate-y-0" : "-translate-y-full"
+          } bg-gradient-to-r from-[#1a1a1a]/90 via-[#121212]/80 to-[#1a1a1a]/90 backdrop-blur-md shadow-xl border-b border-[#bfa46f]/30`}
       >
-        <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+        <div className=" pe-10 lg:px-20">
           <div className="flex items-center justify-between h-16">
             {/* Logo */}
             <Link
               to="/"
               className="text-[#bfa46f] font-bold text-2xl tracking-wide font-poppins select-none hover:text-[#d4c89a] transition-colors duration-300 "
             >
-              <img src="/logo.png" alt="" className=" w-40 mt-2 "/>
+              <img src="/logo.png" alt="logo" className=" w-40 h-40 object-contain" />
             </Link>
 
             {/* Nav Links */}
