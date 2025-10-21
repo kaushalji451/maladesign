@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
-import React, { useEffect } from "react";
+import React, { useEffect, useState } from "react";
+import PopupImage from "../components/PopupImage";
 
 const cards = [
   { id: 1, img: "guleband.jpeg" },
@@ -9,11 +10,12 @@ const cards = [
 
 export default function Guleband() {
 
-    useEffect(() => {
-      window.scrollTo(0, 0);
-    }, []);
+  const [popupImg, setPopupImg] = useState(null);
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
 
-    return (
+  return (
     <div className="min-h-screen bg-gradient-to-br from-[#121212] to-[#1a1a2e] flex flex-col items-center px-4 py-12 font-poppins">
       {/* Heading */}
       <h1 className="text-3xl md:text-4xl font-bold tracking-wide mb-12 text-[#d4c89a] border-b-4 border-[#bfa46f] pb-2">
@@ -29,6 +31,7 @@ export default function Guleband() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: id * 0.15 }}
             className="bg-[#1a1a1a] rounded-2xl shadow-lg overflow-hidden cursor-pointer hover:shadow-[#bfa46f]/40 hover:shadow-xl transition-all duration-300 border border-[#2a2a2a]"
+            onClick={() => setPopupImg(img)}
           >
             {/* Fixed Portrait Box with full width */}
             <div className="w-full h-[420px] bg-[#0d0d0d]">
@@ -47,6 +50,9 @@ export default function Guleband() {
           </motion.div>
         ))}
       </div>
+      {popupImg && (
+        <PopupImage popupImg={popupImg} setPopupImg={setPopupImg} />
+      )}
     </div>
   );
 }

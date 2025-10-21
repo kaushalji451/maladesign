@@ -1,17 +1,17 @@
-import React, { useEffect } from "react";
+import React, { useEffect, useState } from "react";
 import { motion } from "framer-motion";
-
+import PopupImage from "../components/PopupImage";
 const cards = [
   { id: 1, img: "2line1.jpeg" },
   { id: 2, img: "2line2.jpeg" },
 ];
 
 export default function LineMala2() {
+  const [popupImg, setPopupImg] = useState(null);
 
-  
-    useEffect(() => {
-      window.scrollTo(0, 0);
-    }, []);
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-[#121212] to-[#1a1a2e] flex flex-col items-center px-4 py-12 font-poppins">
@@ -29,6 +29,7 @@ export default function LineMala2() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: id * 0.15 }}
             className="bg-[#1a1a1a] rounded-2xl shadow-lg overflow-hidden cursor-pointer hover:shadow-[#bfa46f]/40 hover:shadow-xl transition-all duration-300 border border-[#2a2a2a]"
+            onClick={() => setPopupImg(img)}
           >
             {/* Fixed Portrait Box */}
             <div className="w-full h-[420px] overflow-hidden flex justify-center items-center bg-[#0d0d0d]">
@@ -47,6 +48,9 @@ export default function LineMala2() {
           </motion.div>
         ))}
       </div>
+      {popupImg && (
+        <PopupImage popupImg={popupImg} setPopupImg={setPopupImg} />
+      )}
     </div>
   );
 }
